@@ -1,0 +1,16 @@
+/* Premium dark theme: loaded after styles.css */
+:root{color-scheme:dark;--bg-cream:#0b0908;--bg-cream-alt:#110e0c;--surface-card:#171310;--bg-dark:#070605;--bg-elevated:#14100e;--text-dark:#f2eadd;--text-muted-dark:#a79b8c;--border-dark:rgba(212,161,62,.16);--shadow-soft:0 14px 34px rgba(0,0,0,.5)}
+body{background:var(--bg-cream);color:var(--text-dark)}
+.tab-btn,.dish-card,.info-item,.modal-card,.qty-btn,.roi-card,.customizer-card{background:var(--surface-card);color:var(--text-dark);border-color:var(--border-dark)}
+.tab-btn.active{background:var(--gold);color:#17110a;border-color:var(--gold)}
+.offer-banner .offer-cta{color:#17110a}
+.dish-media{background:linear-gradient(135deg,#2a1d14,#120f0d)}
+.input-light{background:#1b1612;color:#f2eadd;border:1px solid var(--border-dark)}
+.input-light::placeholder,.input-dark::placeholder{color:#8a7f72}
+.input-dark option,.input-light option{background:#171310;color:#f2eadd}
+.compare-bad{background:rgba(217,93,57,.08);border-color:rgba(217,93,57,.3)}
+.compare-good{background:rgba(37,211,102,.07);border-color:rgba(37,211,102,.28)}
+.compare-bad h3{color:#ff9a7e!important}.compare-good h3{color:#5fdc8c!important}
+.sample-note{margin:14px 0 0;font-size:.8rem;color:var(--text-muted-dark)}
+a:focus-visible,button:focus-visible,input:focus-visible,select:focus-visible,textarea:focus-visible{outline:2px solid var(--gold);outline-offset:3px}
+@media (prefers-reduced-motion:reduce){*{transition:none!important;animation:none!important;scroll-behavior:auto!important}}

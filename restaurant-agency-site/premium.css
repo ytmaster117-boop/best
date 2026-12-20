@@ -1,0 +1,19 @@
+/* Premium dark theme: loaded after styles.css */
+:root{color-scheme:dark;--bg-light:#0b0908;--bg-soft:#110e0c;--surface:#171310;--bg-dark:#080606;--bg-dark-card:#14100e;--text-dark:#f2eadd;--text-muted-dark:#a79b8c;--border-dark:rgba(216,177,92,.15);--shadow-sm:0 14px 34px rgba(0,0,0,.5);--gold:#d8b15c}
+body{background:var(--bg-light);letter-spacing:.005em}
+.header{background:rgba(8,6,6,.86)}
+.hero h1,.section-head h2{letter-spacing:-.015em}
+section+section{border-top:1px solid rgba(216,177,92,.08)}
+.card,.price-card,.faq-item{background:linear-gradient(180deg,#1a1512,#120f0d);border:1px solid var(--border-dark)}
+.card-icon{background:rgba(216,177,92,.1);border:1px solid rgba(216,177,92,.22)}
+.btn-dark{background:#241d18;border:1px solid rgba(216,177,92,.32);color:#f2eadd}
+.btn-dark:hover{background:#2f261f}
+.price-card.popular{background:linear-gradient(180deg,#21180f,#0e0a08);border-color:rgba(216,177,92,.65)}
+.popular-pill{color:#17110a}
+.price-features li::before{color:var(--gold)}
+.hero-stats{border-top-color:rgba(216,177,92,.22)}
+.demo-stage{background:#0d0a09}.demo-frame{background:#0b0908}
+.input-dark option{background:#171310;color:#f2eadd}
+.footer{background:#070505}
+a:focus-visible,button:focus-visible,input:focus-visible,select:focus-visible,summary:focus-visible{outline:2px solid var(--gold);outline-offset:3px}
+@media (prefers-reduced-motion:reduce){*{transition:none!important;animation:none!important;scroll-behavior:auto!important}}
