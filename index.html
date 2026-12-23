@@ -1,0 +1,417 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Saffron &amp; Ember — Fresh Off the Grill. Ready When You Walk In.</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600;700;800&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap"
+    rel="stylesheet"
+  />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <!-- Walk-In Footfall Magnet Banner -->
+  <div class="offer-banner">
+    <span class="offer-pill" id="offer-badge">Walk-In Welcome Gift</span>
+    <span id="offer-title">Show This Screen at Your Table for a FREE Crispy Starter</span>
+    <a href="#walkin-pass" class="offer-cta">Claim Offer →</a>
+  </div>
+
+  <!-- Sticky Navigation -->
+  <header class="site-header">
+    <div class="container nav-inner">
+      <a href="#" class="brand">
+        <div class="brand-mark" id="brand-mark">S</div>
+        <div>
+          <div class="brand-name" id="brand-name">Saffron &amp; Ember</div>
+          <div class="brand-sub" id="brand-sub">Wood-Fired Kitchen &amp; Bistro</div>
+        </div>
+      </a>
+
+      <nav class="nav-links" aria-label="Main navigation">
+        <a href="#menu">Menu</a>
+        <a href="#reviews">Reviews</a>
+        <a href="#events">Parties &amp; Combos</a>
+        <a href="#visit">Directions</a>
+      </nav>
+
+      <div class="nav-actions">
+        <div class="status-pill" id="live-status-pill">
+          <span class="status-dot"></span>
+          <span id="live-status-text">Open Now</span>
+        </div>
+        <a href="#walkin-pass" class="btn btn-whatsapp btn-sm" id="nav-wa-btn">
+          WhatsApp Table
+        </a>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <!-- Hero Section -->
+    <section class="hero">
+      <img
+        src="assets/hero-feast.jpg"
+        alt="Warm candlelit table with signature grilled dishes"
+        class="hero-bg"
+        id="hero-img"
+      />
+      <div class="hero-overlay"></div>
+
+      <div class="container hero-grid">
+        <div>
+          <div class="hero-eyebrow">
+            <span>★ <strong id="hero-rating">4.9</strong> (<span id="hero-review-count">380+</span> Google Reviews)</span>
+            <span>•</span>
+            <span id="hero-city">Indiranagar, Bengaluru</span>
+          </div>
+
+          <h1 id="hero-tagline">Fresh Off the Grill. Ready When You Walk In.</h1>
+          <p class="hero-lead" id="hero-subtext">
+            Skip the 30% delivery app markups. Enjoy sizzling chef platters, cozy evening tables, and instant WhatsApp table holds — just 2 minutes from City Center.
+          </p>
+
+          <div class="hero-ctas">
+            <a href="#menu" class="btn btn-accent">Explore Menu &amp; Combos</a>
+            <button type="button" class="btn btn-whatsapp" id="hero-wa-btn">
+              Hold a Table on WhatsApp
+            </button>
+            <a href="#" target="_blank" rel="noopener" class="btn btn-glass" id="hero-maps-btn">
+              Directions
+            </a>
+          </div>
+
+          <div class="hero-trust-row">
+            <div class="hero-trust-item">
+              <strong>Zero Waiting</strong>
+              10-sec WhatsApp table hold
+            </div>
+            <div class="hero-trust-item">
+              <strong>Save Up to 30%</strong>
+              Direct dine-in &amp; pickup prices
+            </div>
+            <div class="hero-trust-item">
+              <strong>Walk-In Friendly</strong>
+              <span id="hero-landmark">2 min walk • Free parking</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Instant Walk-In Pass & Quick WhatsApp Hold -->
+        <aside class="walkin-card" id="walkin-pass">
+          <span class="walkin-badge" id="card-offer-badge">Walk-In Welcome Pass</span>
+          <h2 id="card-offer-title">FREE Crispy Starter on Your First Walk-In</h2>
+          <p id="card-offer-sub">
+            Reserve a table or lock this perk on WhatsApp in 10 seconds — show this code when seated.
+          </p>
+
+          <div class="pass-code-box">
+            <div>
+              <small style="color: var(--text-muted-light); display:block; font-size:0.72rem;">YOUR DINE-IN CODE</small>
+              <span class="pass-code" id="offer-code">WALKIN-FREE</span>
+            </div>
+            <button type="button" class="btn btn-glass btn-sm" id="copy-code-btn">Copy</button>
+          </div>
+
+          <form class="quick-hold-form" id="quick-hold-form">
+            <input
+              type="text"
+              class="input-dark"
+              id="hold-name"
+              placeholder="Your Name (e.g. Rohan)"
+              required
+            />
+            <div class="quick-hold-row">
+              <select class="input-dark" id="hold-guests">
+                <option value="2 Guests">2 Guests</option>
+                <option value="3-4 Guests">3–4 Guests</option>
+                <option value="5-6 Guests">5–6 Guests</option>
+                <option value="7+ Group / Party">7+ Group / Party</option>
+                <option value="Quick Takeaway Pickup">Quick Takeaway</option>
+              </select>
+              <select class="input-dark" id="hold-time">
+                <option value="Walking in in 15 mins">In 15 mins</option>
+                <option value="Tonight 7:30 PM">Tonight 7:30 PM</option>
+                <option value="Tonight 8:30 PM">Tonight 8:30 PM</option>
+                <option value="Lunch Today">Lunch Today</option>
+                <option value="This Weekend">This Weekend</option>
+              </select>
+            </div>
+            <button type="submit" class="btn btn-whatsapp" style="width:100%;">
+              Claim Offer &amp; Hold Table via WhatsApp →
+            </button>
+          </form>
+        </aside>
+      </div>
+    </section>
+
+    <!-- Why Diners Choose Direct Walk-In & WhatsApp -->
+    <section>
+      <div class="container">
+        <div class="section-header">
+          <span class="section-kicker">Better Than Delivery Apps</span>
+          <h2>Why Locals Walk In Instead of Ordering Online</h2>
+          <p>Hotter food, generous portions, zero platform fees, and personal hospitality every single visit.</p>
+        </div>
+
+        <div class="pillars-grid">
+          <article class="pillar-card">
+            <div class="pillar-icon">🔥</div>
+            <h3>Served Sizzling, Never Soggy</h3>
+            <p>
+              Our wood-fired platters and crispy starters go straight from the grill to your table in minutes — never sitting in a delivery bag.
+            </p>
+          </article>
+
+          <article class="pillar-card">
+            <div class="pillar-icon">💬</div>
+            <h3>10-Second WhatsApp Kitchen Line</h3>
+            <p>
+              Coming with family or short on lunch time? Message our kitchen directly on WhatsApp so your table and food are ready when you step in.
+            </p>
+          </article>
+
+          <article class="pillar-card">
+            <div class="pillar-icon">🎁</div>
+            <h3>Direct Dine-In Perks &amp; Combos</h3>
+            <p>
+              We pass the 30% app commission back to you through complimentary starters, loaded family combos, and birthday surprises.
+            </p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Interactive Menu + WhatsApp Pre-Order Builder -->
+    <section class="menu-section" id="menu">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-kicker">Chef's Craving Menu</span>
+          <h2>Most-Loved Dishes &amp; Value Combos</h2>
+          <p>Tap <strong>"+ Add to WhatsApp Inquiry"</strong> on any dishes to hold a table or pre-order for pickup with zero commission.</p>
+        </div>
+
+        <div class="menu-tabs" id="menu-tabs" role="tablist">
+          <button type="button" class="tab-btn active" data-category="All">All Favorites</button>
+          <button type="button" class="tab-btn" data-category="Chef's Specials">Chef's Specials</button>
+          <button type="button" class="tab-btn" data-category="Combos & Feasts">Combos &amp; Feasts</button>
+          <button type="button" class="tab-btn" data-category="Starters & Bites">Starters &amp; Bites</button>
+          <button type="button" class="tab-btn" data-category="Drinks & Desserts">Drinks &amp; Desserts</button>
+        </div>
+
+        <div class="menu-grid" id="menu-grid">
+          <!-- Populated dynamically by app.js from config.js -->
+        </div>
+      </div>
+    </section>
+
+    <!-- Google Reviews + Smart Reputation Booster -->
+    <section class="reviews-section" id="reviews">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-kicker">Loved By Neighborhood Diners</span>
+          <h2>Rated <span id="reviews-rating-num">4.9</span> ★ on Google Maps</h2>
+          <p>Real stories from walk-in guests — plus a 10-second way to share your experience and unlock a sweet reward.</p>
+        </div>
+
+        <div class="reviews-layout">
+          <div class="review-cards-stack" id="review-cards-stack">
+            <!-- Populated dynamically from config.js -->
+          </div>
+
+          <!-- Smart Review Shield & Google Review Booster -->
+          <div class="review-magnet-box">
+            <span class="walkin-badge">Table QR &amp; Diner Feedback</span>
+            <h3>Dined With Us Recently?</h3>
+            <p class="subtitle">Tap a star rating below — 4 &amp; 5 star ratings unlock a dessert treat on your next walk-in!</p>
+
+            <div class="star-picker" id="star-picker" aria-label="Rate your experience from 1 to 5 stars">
+              <button type="button" class="star-btn" data-stars="1" aria-label="1 star">★</button>
+              <button type="button" class="star-btn" data-stars="2" aria-label="2 stars">★</button>
+              <button type="button" class="star-btn" data-stars="3" aria-label="3 stars">★</button>
+              <button type="button" class="star-btn" data-stars="4" aria-label="4 stars">★</button>
+              <button type="button" class="star-btn" data-stars="5" aria-label="5 stars">★</button>
+            </div>
+
+            <!-- 4-5 Star Outcome -->
+            <div class="review-outcome" id="outcome-happy">
+              <h4>🎉 You Made Our Kitchen Smile!</h4>
+              <p>
+                Tap below to post your quick review on Google Maps. Show the confirmation screenshot on your next visit for a <strong>Free House Dessert (Code: SWEET10)</strong>!
+              </p>
+              <a href="#" target="_blank" rel="noopener" class="btn btn-whatsapp" id="google-review-direct-btn" style="width:100%;">
+                Post 5★ Review on Google Maps →
+              </a>
+            </div>
+
+            <!-- 1-3 Star Outcome (Private Recovery to Owner WhatsApp) -->
+            <div class="review-outcome" id="outcome-recover">
+              <h4>💛 Help Us Make It Right Today</h4>
+              <p>
+                We are sorry your visit wasn't 5-star perfect. Send a quick note directly to the Owner on WhatsApp — we personally respond and fix every issue.
+              </p>
+              <textarea
+                id="private-feedback-text"
+                rows="3"
+                class="input-dark"
+                placeholder="Tell us what went wrong so we can fix it..."
+                style="margin-bottom:10px;"
+              ></textarea>
+              <button type="button" class="btn btn-accent" id="send-private-feedback-btn" style="width:100%;">
+                Send Directly to Owner on WhatsApp →
+              </button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Group Bookings, Birthdays & Bulk Takeaway -->
+    <section id="events">
+      <div class="container">
+        <div class="events-box">
+          <div>
+            <span class="walkin-badge">High-Value Group Bookings</span>
+            <h2>Planning a Birthday, Family Dinner, or Office Lunch?</h2>
+            <p>
+              Skip awkward restaurant calls. Tap any occasion to open a pre-filled WhatsApp inquiry for custom group pricing, reserved corner tables, and complimentary celebration dessert!
+            </p>
+            <div class="event-chips">
+              <button type="button" class="event-chip" data-occasion="Birthday Dinner (6–12 Guests)">🎂 Birthday Table</button>
+              <button type="button" class="event-chip" data-occasion="Family Weekend Feast (5+ Guests)">👨‍👩‍👧‍👦 Family Dinner</button>
+              <button type="button" class="event-chip" data-occasion="Office Team Lunch / Catering (10+ Boxes)">💼 Office Lunch Pack</button>
+              <button type="button" class="event-chip" data-occasion="Custom Party Tray Takeaway">🥡 Party Takeaway</button>
+            </div>
+          </div>
+
+          <div style="background: rgba(255,255,255,0.06); border:1px solid rgba(255,255,255,0.14); border-radius:18px; padding:24px;">
+            <strong style="display:block; font-size:1.1rem; margin-bottom:10px; color:#f4cb77;">Group Perks Included:</strong>
+            <ul style="margin:0; padding-left:18px; color:#e4d8ca; display:grid; gap:8px; font-size:0.92rem;">
+              <li>Zero booking deposit for small groups</li>
+              <li>Complimentary celebration cake plating</li>
+              <li>Custom per-person combo menus on request</li>
+              <li>Fast 5-minute WhatsApp confirmation</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Location, Atmosphere & Directions -->
+    <section id="visit" style="background: var(--bg-cream-alt);">
+      <div class="container location-grid">
+        <div class="location-photo">
+          <img
+            src="assets/interior-cozy.jpg"
+            alt="Warm cozy restaurant dining room ready for walk-in guests"
+            id="interior-img"
+          />
+          <div class="location-badge">
+            <strong id="loc-name">Saffron &amp; Ember</strong> • Warm seating for couples, families &amp; groups
+          </div>
+        </div>
+
+        <div>
+          <span class="section-kicker">Walk In Tonight</span>
+          <h2 style="font-family:var(--font-display); font-size:clamp(1.8rem,3vw,2.5rem); margin:0 0 10px;">
+            Easy to Find. Worth Every Bite.
+          </h2>
+          <p style="color:var(--text-muted-dark); margin:0;">
+            No complicated parking or long waits. Tap for live Google Maps directions or ping us on WhatsApp before you leave home.
+          </p>
+
+          <div class="info-list">
+            <div class="info-item">
+              <span>📍</span>
+              <div>
+                <strong>Address &amp; Landmark</strong>
+                <small id="loc-address">14, 100 Feet Road, Near Metro Pillar 42, Indiranagar</small><br />
+                <small id="loc-landmark" style="color:var(--accent); font-weight:600;">2 min walk from Metro Station • Free Parking</small>
+              </div>
+            </div>
+
+            <div class="info-item">
+              <span>🕒</span>
+              <div>
+                <strong>Opening Hours</strong>
+                <small id="loc-hours">Daily: 11:00 AM – 11:00 PM (Walk-ins always welcome)</small>
+              </div>
+            </div>
+
+            <div class="info-item">
+              <span>📞</span>
+              <div>
+                <strong>Direct Kitchen Phone &amp; WhatsApp</strong>
+                <small id="loc-phone">+91 98765 43210</small>
+              </div>
+            </div>
+          </div>
+
+          <div style="display:flex; flex-wrap:wrap; gap:12px;">
+            <a href="#" target="_blank" rel="noopener" class="btn btn-accent" id="loc-maps-btn">
+              Open in Google Maps →
+            </a>
+            <button type="button" class="btn btn-whatsapp" id="loc-wa-btn">
+              Message on WhatsApp
+            </button>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Floating Bottom WhatsApp Inquiry Tray -->
+  <div class="floating-bar" id="floating-bar">
+    <div class="floating-summary">
+      <span id="tray-count">0 dishes</span> selected • <span id="tray-total">Instant WhatsApp Inquiry</span>
+    </div>
+    <button type="button" class="btn btn-whatsapp btn-sm" id="open-tray-btn">
+      Review &amp; Send on WhatsApp →
+    </button>
+  </div>
+
+  <!-- WhatsApp Inquiry Tray Modal -->
+  <div class="modal-backdrop" id="tray-modal" aria-hidden="true">
+    <div class="modal-card">
+      <div class="modal-header">
+        <h3>Your WhatsApp Kitchen Inquiry</h3>
+        <button type="button" class="close-btn" id="close-tray-btn" aria-label="Close">×</button>
+      </div>
+
+      <div id="tray-items-container" class="tray-list"></div>
+
+      <form id="tray-send-form">
+        <input type="text" class="input-light" id="tray-customer-name" placeholder="Your Name" required />
+        <select class="input-light" id="tray-visit-type">
+          <option value="Dine-In (Hold Table + Pre-Order)">Dine-In (Hold Table + Apply Free Starter Offer)</option>
+          <option value="Quick Takeaway Pickup">Quick Takeaway Pickup (Skip Wait)</option>
+          <option value="Direct Local Delivery Inquiry">Ask About Direct Local Delivery</option>
+        </select>
+        <input type="text" class="input-light" id="tray-arrival-time" placeholder="Arrival Time & Guests (e.g. 8:00 PM, 4 people)" />
+        <button type="submit" class="btn btn-whatsapp" style="width:100%; margin-top:6px;">
+          Send Order / Table Inquiry on WhatsApp →
+        </button>
+      </form>
+    </div>
+  </div>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div>
+        <strong style="color:#fff; font-family:var(--font-display); font-size:1.15rem;" id="footer-brand">Saffron &amp; Ember</strong>
+        <div style="font-size:0.84rem; margin-top:4px;" id="footer-address">14, 100 Feet Road, Indiranagar • Open Daily</div>
+      </div>
+
+      <a href="pitch.html" class="owner-pitch-link">
+        🚀 Restaurant Owner? See ROI &amp; Customize This Site →
+      </a>
+    </div>
+  </footer>
+
+  <script src="config.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
