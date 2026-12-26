@@ -1,0 +1,594 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Nirva Cafe &amp; Restaurant | Pure Veg Cafe, Fine Dining &amp; Party Hall — Meerut</title>
+  <meta name="description" content="Nirva Cafe, Garh Road, Meerut — Where taste meets tranquility. 4.8★ (373 Google reviews). 100% pure vegetarian menu, handcrafted coffee, Tandoori Chai, Kurkure Momos, Live Music &amp; upstairs Party Hall." />
+  <meta name="theme-color" content="#111914" />
+
+  <!-- Open Graph / Social -->
+  <meta property="og:type" content="restaurant" />
+  <meta property="og:title" content="Nirva Cafe &amp; Restaurant | The Great Eatscape — Meerut" />
+  <meta property="og:description" content="100% pure vegetarian cafe &amp; fine dining on Garh Road, Meerut. Handcrafted coffee, famous Kurkure Momos, upstairs Party Hall, and soulful evenings." />
+  <meta property="og:image" content="assets/interior-panoramic.jpg" />
+  <meta property="og:locale" content="en_IN" />
+
+  <!-- Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,500;1,600&family=JetBrains+Mono:wght@400;500;600&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="icon" type="image/png" href="assets/logo.png" />
+  <link rel="stylesheet" href="styles.css" />
+
+  <!-- Valid Restaurant / CafeOrCoffeeShop Structured Data -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "CafeOrCoffeeShop",
+    "name": "Nirva Cafe",
+    "alternateName": "Nirva Cafe & Restaurant",
+    "description": "Where taste meets tranquility. 100% pure vegetarian cafe, fine dining restaurant, and upstairs party hall on Garh Road, Meerut.",
+    "telephone": "+91-73107-71278",
+    "email": "thenirvacafe@gmail.com",
+    "servesCuisine": ["Pure Vegetarian", "Cafe", "North Indian", "Indo-Chinese", "Continental"],
+    "priceRange": "₹₹",
+    "address": {
+      "@type": "PostalAddress",
+      "streetAddress": "Harsh Commercial Park, 24, Garh Road, Ajanta Colony",
+      "addressLocality": "Meerut",
+      "addressRegion": "UP",
+      "postalCode": "250004",
+      "addressCountry": "IN"
+    },
+    "geo": {
+      "@type": "GeoCoordinates",
+      "latitude": 28.9631071,
+      "longitude": 77.7444593
+    },
+    "openingHoursSpecification": [
+      { "@type": "OpeningHoursSpecification", "dayOfWeek": ["Monday","Tuesday","Wednesday","Thursday","Friday","Saturday"], "opens": "11:00", "closes": "23:00" },
+      { "@type": "OpeningHoursSpecification", "dayOfWeek": "Sunday", "opens": "10:00", "closes": "23:00" }
+    ],
+    "aggregateRating": {
+      "@type": "AggregateRating",
+      "ratingValue": "4.8",
+      "reviewCount": "373"
+    },
+    "sameAs": [
+      "https://linktr.ee/nirvacafe",
+      "https://instagram.com/nirvacafe"
+    ]
+  }
+  </script>
+</head>
+<body>
+  <!-- Preloader -->
+  <div class="preloader" id="preloader" aria-hidden="true">
+    <div class="preloader-inner">
+      <img src="assets/logo.png" alt="Nirva Cafe Crest" class="preloader-crest" width="78" height="78" />
+      <span class="preloader-label">Nirva Cafe · Meerut</span>
+    </div>
+  </div>
+
+  <div class="cursor-halo" id="cursor-halo" aria-hidden="true"></div>
+  <div class="scroll-progress" id="scroll-progress" aria-hidden="true"></div>
+
+  <!-- Header -->
+  <header class="site-header" id="site-header">
+    <div class="container nav-bar">
+      <a href="#top" class="brand-lockup" aria-label="Nirva Cafe Home">
+        <img src="assets/logo.png" alt="Nirva Cafe Logo" class="brand-logo" width="44" height="44" />
+        <div>
+          <span class="brand-name">Nirva Cafe</span>
+          <span class="brand-sub">The Great Eatscape · Meerut</span>
+        </div>
+      </a>
+
+      <nav aria-label="Primary Navigation">
+        <ul class="nav-links">
+          <li><a href="#story">Story</a></li>
+          <li><a href="#experiences">Experiences</a></li>
+          <li><a href="#menu">Menu</a></li>
+          <li><a href="#gallery">Gallery</a></li>
+          <li><a href="#reviews">Reviews</a></li>
+          <li><a href="#visit">Visit &amp; Reserve</a></li>
+        </ul>
+      </nav>
+
+      <div class="nav-actions">
+        <a href="tel:+917310771278" class="btn btn-outline-light btn-sm nav-desktop-cta">Call +91 73107 71278</a>
+        <a href="#visit" class="btn btn-gold btn-sm magnetic nav-desktop-cta">Reserve Table</a>
+        <button class="nav-toggle" id="nav-toggle" aria-label="Open menu" aria-expanded="false">☰ Menu</button>
+      </div>
+    </div>
+  </header>
+
+  <!-- Mobile Navigation Drawer -->
+  <div class="mobile-drawer" id="mobile-drawer" aria-hidden="true">
+    <button class="drawer-close" id="drawer-close" aria-label="Close navigation">✕</button>
+    <a href="#story" class="drawer-link">Our Story</a>
+    <a href="#experiences" class="drawer-link">Signature Experiences</a>
+    <a href="#menu" class="drawer-link">Full Pure Veg Menu</a>
+    <a href="#gallery" class="drawer-link">Inside Nirva Gallery</a>
+    <a href="#reviews" class="drawer-link">Guest Reviews (4.8★)</a>
+    <a href="#visit" class="drawer-link">Visit &amp; Reserve</a>
+    <a href="https://api.whatsapp.com/send?phone=917310771278&text=Hello%20Nirva%20Cafe%2C%20I%20would%20like%20to%20book%20a%20table." target="_blank" rel="noopener noreferrer" class="btn btn-gold" style="margin-top:1rem;">WhatsApp Table Booking</a>
+  </div>
+
+  <main id="top">
+    <!-- 1. CINEMATIC HERO -->
+    <section class="hero" aria-label="Welcome to Nirva Cafe">
+      <div class="hero-backdrop">
+        <img src="assets/interior-panoramic.jpg" alt="Warm interior seating, woven rattan pendant lamps and botanical ceiling decor inside Nirva Cafe Meerut" class="hero-slide is-active" fetchpriority="high" />
+        <img src="assets/interior-main.jpg" alt="Fluted wood coffee counter, checkered floor and brick feature wall at Nirva Cafe Meerut" class="hero-slide" />
+        <img src="assets/dining-vibes.jpg" alt="Evening table dining spread and soft warm lighting inside Nirva Cafe" class="hero-slide" />
+      </div>
+      <div class="hero-scrim" aria-hidden="true"></div>
+      <canvas id="hero-canvas" aria-hidden="true"></canvas>
+
+      <div class="container hero-grid">
+        <div class="hero-copy">
+          <div class="hero-badges">
+            <span class="pill-badge"><span class="veg-dot" aria-hidden="true"></span> 100% Pure Vegetarian</span>
+            <span class="pill-badge">★ 4.8 / 5 · 373 Google Reviews</span>
+            <span class="pill-badge">Harsh Commercial Park, Garh Rd</span>
+          </div>
+
+          <h1 class="hero-title">
+            Where taste meets <em>tranquility.</em>
+          </h1>
+
+          <p class="hero-sub">
+            Named after <strong>Nirvana</strong> — a peaceful, happy state of mind. Step off Garh Road into warm brick walls, soft rattan glow, handcrafted coffee, and Meerut’s favourite pure-veg kitchen.
+          </p>
+
+          <div class="hero-ctas">
+            <a href="#menu" class="btn btn-gold magnetic">Explore Official Menu (130+ Items)</a>
+            <a href="https://api.whatsapp.com/send?phone=917310771278&text=Hello%20Nirva%20Cafe%2C%20I%20would%20like%20to%20reserve%20a%20table." target="_blank" rel="noopener noreferrer" class="btn btn-outline-light magnetic">Book via WhatsApp</a>
+            <a href="https://www.google.com/maps/dir/?api=1&destination=Nirva%20Cafe%2C%20Harsh%20Commercial%20Park%2C%2024%2C%20Garh%20Rd%2C%20Ajanta%20Colony%2C%20Meerut%2C%20Uttar%20Pradesh%20250004%2C%20India" target="_blank" rel="noopener noreferrer" class="btn btn-outline-light">Directions ↗</a>
+          </div>
+        </div>
+
+        <aside class="hero-card tilt-card" aria-label="Nirva Cafe Highlights">
+          <div class="hero-card-media">
+            <img src="assets/platter-manchurian.jpg" alt="Signature starter platter on wooden tray with Nirva Cafe engraved coaster" />
+            <span class="hero-card-tag">Served on Signature Oak Trays</span>
+          </div>
+          <div>
+            <div style="font-family: var(--font-display); font-size: 1.4rem; font-weight: 700;">Fresh food, great coffee &amp; good vibes</div>
+            <p style="margin: 0.25rem 0 0; font-size: 0.86rem; color: var(--text-light-muted);">Open Mon–Sat 11 AM–11 PM · Sun 10 AM–11 PM · Upstairs Party Hall &amp; Live Acoustic Evenings</p>
+          </div>
+          <div class="hero-metrics">
+            <div><div class="metric-val" data-count="4.8">4.8<span class="metric-star" aria-hidden="true">★</span></div><div class="metric-lbl">Google Rating</div></div>
+            <div><div class="metric-val" data-count="373">373</div><div class="metric-lbl">Verified Reviews</div></div>
+            <div><div class="metric-val">100%</div><div class="metric-lbl">Pure Veg Kitchen</div></div>
+          </div>
+        </aside>
+      </div>
+    </section>
+
+    <!-- Atmospheric Ticker -->
+    <div class="ribbon" aria-hidden="true">
+      <div class="ribbon-track">
+        <span>The Great Eatscape</span>
+        <span>100% Pure Vegetarian</span>
+        <span>Kurkure &amp; Tandoor Momos</span>
+        <span>Smoky Tandoori Chai</span>
+        <span>No Onion No Garlic On Request</span>
+        <span>Upstairs Birthday &amp; Party Hall</span>
+        <span>Garh Road, Meerut</span>
+        <span>The Great Eatscape</span>
+        <span>100% Pure Vegetarian</span>
+        <span>Kurkure &amp; Tandoor Momos</span>
+        <span>Smoky Tandoori Chai</span>
+        <span>No Onion No Garlic On Request</span>
+        <span>Upstairs Birthday &amp; Party Hall</span>
+        <span>Garh Road, Meerut</span>
+      </div>
+    </div>
+
+    <!-- 2. ABOUT / STORY -->
+    <section id="story" class="section section-cream">
+      <div class="container about-grid">
+        <div class="about-frames">
+          <div class="frame-card frame-tall reveal-up">
+            <img src="assets/interior-main.jpg" alt="Inside Nirva Cafe showing warm pendant lighting, leather-teak dining chairs, and illuminated wall crest" loading="lazy" />
+          </div>
+          <div class="frame-card frame-side reveal-up">
+            <img src="assets/exterior-night.jpg" alt="Nirva Cafe illuminated evening storefront at Harsh Commercial Park, Garh Road, Meerut" loading="lazy" />
+          </div>
+        </div>
+
+        <div class="reveal-up">
+          <span class="eyebrow">Our Philosophy</span>
+          <h2 class="display-title">Calm, happy, and <em>unhurried.</em></h2>
+          <p class="lead">
+            “At Nirva, we bring you more than just food — we bring you a calm, cozy place to relax and enjoy. The name comes from <strong>Nirvana</strong>, which means a happy, peaceful state of mind.”
+          </p>
+          <p style="margin-top: 1rem; color: var(--text-dark-muted);">
+            Located in Harsh Commercial Park on Garh Road, Nirva Cafe &amp; Restaurant blends botanical cafe warmth with full-course North Indian, Indo-Chinese, and wood-oven comfort — every dish cooked fresh with strict hygiene and wheelchair-accessible convenience.
+          </p>
+
+          <div class="about-pillars">
+            <div class="pillar">
+              <h3>100% Pure Vegetarian</h3>
+              <p>Fresh-made coffee, momos, pastas, chaap &amp; Indian thalis — zero compromise on hygiene.</p>
+            </div>
+            <div class="pillar">
+              <h3>No Onion, No Garlic</h3>
+              <p>Specially prepared Sattvic / Jain-friendly dining available on request for family gatherings.</p>
+            </div>
+            <div class="pillar">
+              <h3>Upstairs Party Hall</h3>
+              <p>Colourful private event floor upstairs tailored for birthdays, anniversaries &amp; meetups.</p>
+            </div>
+            <div class="pillar">
+              <h3>Accessible &amp; Welcoming</h3>
+              <p>Wheelchair-accessible parking, entrance, and spacious indoor seating with polite staff.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 3. SIGNATURE EXPERIENCES -->
+    <section id="experiences" class="section section-forest">
+      <div class="container">
+        <div class="reveal-up">
+          <span class="eyebrow">Signature Experiences</span>
+          <h2 class="display-title">Crafted for <em>cravings</em> &amp; celebrations.</h2>
+          <p class="lead">From crispy street-inspired momo platters and sizzling clay-cup chai to private celebrations upstairs.</p>
+        </div>
+
+        <div class="exp-grid">
+          <article class="exp-card span-7 tilt-card reveal-up">
+            <img src="assets/spread-mocktails.jpg" alt="Nirva Cafe table spread featuring Kurkure momos, triple dips, wraps, and vibrant mocktails" class="exp-card-bg" loading="lazy" />
+            <div class="exp-content">
+              <span class="exp-num">01 / Crowd Obsession</span>
+              <h3>Momos Magic &amp; Sharing Boards</h3>
+              <p>Five styles on one board — Veg Steam, Paneer Kurkure, Smoky Tandoor, Chilly &amp; Cream Momos (₹359) alongside Loaded Chinese (₹489) &amp; Tandoor Platters (₹509).</p>
+            </div>
+          </article>
+
+          <article class="exp-card span-5 tilt-card reveal-up">
+            <img src="assets/pizza-olive-corn.jpg" alt="Stone-baked veg pizza on wooden peel topped with olives, corn, and capsicum at Nirva Cafe" class="exp-card-bg" loading="lazy" />
+            <div class="exp-content">
+              <span class="exp-num">02 / Comfort Craft</span>
+              <h3>Oven Pizzas, Pasta &amp; Baked Bowls</h3>
+              <p>Hand-tossed Cheesy Margherita &amp; Farmhouse pizzas, pink-blush Mix Sauce Pasta, and molten baked bowls served piping hot.</p>
+            </div>
+          </article>
+
+          <article class="exp-card span-6 tilt-card reveal-up">
+            <img src="assets/interior-panoramic.jpg" alt="Spacious dining hall with warm brick wall, wicker chandeliers, and cozy group tables at Nirva Cafe" class="exp-card-bg" loading="lazy" />
+            <div class="exp-content">
+              <span class="exp-num">03 / Upstairs Floor</span>
+              <h3>Private Party Hall &amp; Live Music Nights</h3>
+              <p>Host birthdays and family milestones in our dedicated upstairs party space — or unwind during soulful live acoustic evenings (7:30 PM onwards on special nights).</p>
+            </div>
+          </article>
+
+          <article class="exp-card span-6 tilt-card reveal-up">
+            <img src="assets/baked-pasta-bowl.jpg" alt="Baked pasta with olives and corn beside house dip and Nirva coaster" class="exp-card-bg" loading="lazy" />
+            <div class="exp-content">
+              <span class="exp-num">04 / Coffee &amp; Chaap Kitchen</span>
+              <h3>From Lotus Biscoff Shakes to Dal Makhani</h3>
+              <p>Start with Tandoori Chai (₹65) or Cafe Frappe with Ice Cream (₹239), or stay for full-course Afghani Chaap, Paneer Lababdar &amp; Chur Chur Naan.</p>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- 4. INTERACTIVE OFFICIAL MENU -->
+    <section id="menu" class="section section-cream">
+      <div class="container">
+        <div class="reveal-up" style="display:flex; flex-wrap:wrap; justify-content:space-between; align-items:flex-end; gap:1rem;">
+          <div>
+            <span class="eyebrow">Verified Official Menu</span>
+            <h2 class="display-title">Pure Veg flavours, <em>honest prices.</em></h2>
+            <p class="lead">Transcribed verbatim from Nirva Cafe’s official 10-page menu PDF. Filter by course or search your favourite dish below.</p>
+          </div>
+          <a href="assets/nirva-cafe-menu.pdf" target="_blank" rel="noopener noreferrer" class="btn btn-dark btn-sm">Download Official PDF Menu ↗</a>
+        </div>
+
+        <div class="menu-controls">
+          <div class="menu-tabs" role="tablist" aria-label="Menu Categories" id="menu-tabs"></div>
+          <div class="menu-search-wrap">
+            <span class="menu-search-icon" aria-hidden="true">⌕</span>
+            <label for="menu-search" class="sr-only">Search menu items</label>
+            <input type="search" id="menu-search" class="menu-search" placeholder="Search momos, chai, chaap, pasta..." />
+          </div>
+        </div>
+
+        <div class="menu-grid" id="menu-grid" aria-live="polite"></div>
+
+        <div class="menu-footer-note">
+          <div>
+            <strong>Guest Notes (from Official Menu):</strong> 100% Pure Veg · GST Extra · Takeaway &amp; packing available · <em>No onion, no garlic</em> preparation available on request for gatherings · Also delivering via <strong>Zomato &amp; Swiggy</strong>.
+          </div>
+          <a href="https://api.whatsapp.com/send?phone=917310771278&text=Hi%20Nirva%20Cafe%2C%20I%27d%20like%20to%20inquire%20about%20takeaway%20%2F%20no-onion-garlic%20menu%20options." target="_blank" rel="noopener noreferrer" class="btn btn-dark btn-sm">Ask Kitchen on WhatsApp</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- 5. AUTHENTIC GALLERY -->
+    <section id="gallery" class="section section-deep">
+      <div class="container">
+        <div class="reveal-up">
+          <span class="eyebrow">Real Photographs · Zero Stock</span>
+          <h2 class="display-title">Inside <em>Harsh Commercial Park.</em></h2>
+          <p class="lead">Every frame below is an authentic cafe-uploaded photograph from Nirva Cafe’s Google Maps showcase — click any photo to inspect full size.</p>
+        </div>
+
+        <div class="gallery-grid" id="gallery-grid">
+          <figure class="gallery-item g-wide g-tall" tabindex="0" data-src="assets/interior-panoramic.jpg" data-caption="Warm brick arches, woven pendant chandeliers &amp; group dining hall at Nirva Cafe, Meerut.">
+            <img src="assets/interior-panoramic.jpg" alt="Wide dining hall panorama at Nirva Cafe" loading="lazy" />
+            <figcaption class="gallery-caption">Main Dining Sanctuary · Wicker Lamps &amp; Botanical Drapes</figcaption>
+          </figure>
+          <figure class="gallery-item" tabindex="0" data-src="assets/platter-manchurian.jpg" data-caption="Veg Manchurian starter served on Nirva Cafe's signature engraved oak tray.">
+            <img src="assets/platter-manchurian.jpg" alt="Veg Manchurian starter platter with Nirva Cafe coaster" loading="lazy" />
+            <figcaption class="gallery-caption">Signature Manchurian Platter</figcaption>
+          </figure>
+          <figure class="gallery-item" tabindex="0" data-src="assets/pizza-cheesy-corn.jpg" data-caption="Freshly baked cheesy sweet corn pizza on a wooden peel with house dip.">
+            <img src="assets/pizza-cheesy-corn.jpg" alt="Cheesy corn pizza on wooden board" loading="lazy" />
+            <figcaption class="gallery-caption">Cheesy Corn Pizza</figcaption>
+          </figure>
+          <figure class="gallery-item g-tall" tabindex="0" data-src="assets/interior-main.jpg" data-caption="The fluted timber bar counter, lit Nirva emblem, and checkered floors ready for evening celebrations.">
+            <img src="assets/interior-main.jpg" alt="Fluted wood bar counter and birthday decor inside Nirva Cafe" loading="lazy" />
+            <figcaption class="gallery-caption">Espresso Bar &amp; Celebration Corner</figcaption>
+          </figure>
+          <figure class="gallery-item" tabindex="0" data-src="assets/platter-chilli-paneer.jpg" data-caption="Crisp Chilly Paneer tossed with fresh peppers and house dipping sauce.">
+            <img src="assets/platter-chilli-paneer.jpg" alt="Chilly paneer starter close up" loading="lazy" />
+            <figcaption class="gallery-caption">Chilly Paneer Dry</figcaption>
+          </figure>
+          <figure class="gallery-item g-wide" tabindex="0" data-src="assets/spread-mocktails.jpg" data-caption="Kurkure momos, wraps, triple house dips &amp; mocktail spread inside the cafe.">
+            <img src="assets/spread-mocktails.jpg" alt="Mocktails, momos, and rolls feast table" loading="lazy" />
+            <figcaption class="gallery-caption">Kurkure Momos &amp; Mocktails Spread</figcaption>
+          </figure>
+          <figure class="gallery-item" tabindex="0" data-src="assets/baked-pasta-bowl.jpg" data-caption="Comfort baked pasta bowl with golden mozzarella and olives.">
+            <img src="assets/baked-pasta-bowl.jpg" alt="Baked pasta bowl on Nirva tray" loading="lazy" />
+            <figcaption class="gallery-caption">Loaded Cheesy Pasta Bowl</figcaption>
+          </figure>
+          <figure class="gallery-item g-wide" tabindex="0" data-src="assets/exterior-night.jpg" data-caption="Nirva The Great Eatscape glowing storefront along Garh Road at dusk.">
+            <img src="assets/exterior-night.jpg" alt="Nirva Cafe exterior signage lit up at night" loading="lazy" />
+            <figcaption class="gallery-caption">Garh Road Facade at Night</figcaption>
+          </figure>
+          <figure class="gallery-item g-wide" tabindex="0" data-src="assets/pizza-olive-corn.jpg" data-caption="Stone-baked olive, capsicum &amp; sweet corn pizza served on a wooden peel with house dip.">
+            <img src="assets/pizza-olive-corn.jpg" alt="Veg pizza with olives and corn at Nirva Cafe" loading="lazy" />
+            <figcaption class="gallery-caption">Hand-Tossed Veg Pizza</figcaption>
+          </figure>
+        </div>
+      </div>
+    </section>
+
+    <!-- Lightbox Modal -->
+    <div class="lightbox" id="lightbox" role="dialog" aria-modal="true" aria-label="Gallery photo preview">
+      <button class="drawer-close" id="lightbox-close" aria-label="Close lightbox">✕</button>
+      <div class="lightbox-box">
+        <img src="" alt="" id="lightbox-img" />
+        <p class="lightbox-caption" id="lightbox-caption"></p>
+      </div>
+    </div>
+
+    <!-- 6. VERIFIED GOOGLE REVIEWS -->
+    <section id="reviews" class="section section-forest">
+      <div class="container">
+        <div class="reviews-header reveal-up">
+          <div>
+            <span class="eyebrow">Verified Guest Love</span>
+            <h2 class="display-title">Loved by <em>Meerut</em> diners.</h2>
+          </div>
+          <a href="https://www.google.com/maps/search/Nirva+Cafe+%26+Restaurant+Harsh+Commercial+Park+Meerut" target="_blank" rel="noopener noreferrer" class="rating-summary">
+            <div class="rating-score">4.8</div>
+            <div>
+              <div style="color: var(--gold-bright); font-weight: 700;">★★★★★ · Google Maps</div>
+              <div style="font-size: 0.84rem; color: var(--text-light-muted);">Based on <strong>373</strong> verified reviews (319 five-star) ↗</div>
+            </div>
+          </a>
+        </div>
+
+        <div class="reviews-grid">
+          <article class="review-card reveal-up">
+            <p class="review-quote">“Had a great experience! Lovely ambience, delicious food, and excellent hospitality. Celebrated a birthday here, and it was truly memorable. Highly recommended!”</p>
+            <div class="review-author">
+              <div><strong>Arpit Mathur</strong><span>Google Review · Birthday Celebration</span></div>
+              <span style="color: var(--gold);">★★★★★</span>
+            </div>
+          </article>
+
+          <article class="review-card reveal-up">
+            <p class="review-quote">“Absolutely loved the vibe of this café! Everything from the ambience to the food and service was on point. A must-visit if you’re looking for a nice café experience.”</p>
+            <div class="review-author">
+              <div><strong>Saurabh Kumar</strong><span>Google Review · Cafe Experience</span></div>
+              <span style="color: var(--gold);">★★★★★</span>
+            </div>
+          </article>
+
+          <article class="review-card reveal-up">
+            <p class="review-quote">“The atmosphere and ambience were absolutely amazing, with such a beautiful and peaceful vibe. The food was delicious, beautifully presented and tasted great. Staff was polite and welcoming.”</p>
+            <div class="review-author">
+              <div><strong>Nandani Verma</strong><span>Google Review · Ambience &amp; Plating</span></div>
+              <span style="color: var(--gold);">★★★★★</span>
+            </div>
+          </article>
+        </div>
+
+        <div class="review-topics" aria-label="Frequently praised topics on Google Maps">
+          <span class="topic-chip">Ambience (77 mentions)</span>
+          <span class="topic-chip">Food Quality (15)</span>
+          <span class="topic-chip">Polite &amp; Humble Staff (15)</span>
+          <span class="topic-chip">Soft Lighting &amp; Music</span>
+          <span class="topic-chip">Kurkure Momos &amp; Momo Platter</span>
+          <span class="topic-chip">Ample Seating &amp; Parking</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- 7. VISIT & WHATSAPP RESERVATIONS -->
+    <section id="visit" class="section section-cream">
+      <div class="container visit-grid">
+        <div class="booking-card reveal-up">
+          <span class="eyebrow">Instant Table &amp; Party Hall Booking</span>
+          <h2 class="display-title" style="font-size: clamp(2rem, 3.6vw, 3rem);">Reserve your <em>tranquil corner.</em></h2>
+          <p style="margin:0; font-size:0.92rem; color: var(--text-dark-muted);">Fill your preferences and launch a pre-formatted reservation directly on Nirva Cafe’s verified WhatsApp (<strong>+91 73107 71278</strong>), or book via Google Reserve.</p>
+
+          <form id="booking-form" class="form-grid">
+            <div class="field">
+              <label for="guest-name">Your Name</label>
+              <input id="guest-name" type="text" required placeholder="e.g. Aarav Sharma" />
+            </div>
+            <div class="field">
+              <label for="guest-count">Guests</label>
+              <select id="guest-count">
+                <option value="2 Guests">2 Guests</option>
+                <option value="4 Guests">4 Guests</option>
+                <option value="6 Guests">6 Guests</option>
+                <option value="8–15 Guests">8–15 Guests</option>
+                <option value="15+ Party Hall Group">15+ Party Hall Group</option>
+              </select>
+            </div>
+            <div class="field">
+              <label for="visit-date">Date</label>
+              <input id="visit-date" type="date" required />
+            </div>
+            <div class="field">
+              <label for="visit-time">Preferred Time</label>
+              <select id="visit-time">
+                <option>12:30 PM (Lunch)</option>
+                <option>04:30 PM (Coffee &amp; Snacks)</option>
+                <option selected>07:30 PM (Dinner &amp; Vibes)</option>
+                <option>09:00 PM (Late Dinner)</option>
+              </select>
+            </div>
+            <div class="field field-full">
+              <label for="occasion">Seating / Celebration</label>
+              <select id="occasion">
+                <option>Main Cozy Cafe Dining</option>
+                <option>Upstairs Colourful Party Hall (Birthday / Anniversary)</option>
+                <option>Family Fine Dining Table</option>
+              </select>
+            </div>
+            <div class="field field-full">
+              <label class="checkbox-row">
+                <input type="checkbox" id="no-onion-garlic" />
+                Request Sattvic / No Onion, No Garlic preparation
+              </label>
+            </div>
+            <div class="field field-full" style="display:flex; flex-wrap:wrap; gap:0.75rem; margin-top:0.3rem;">
+              <button type="submit" class="btn btn-dark" style="flex:1;">Send Booking on WhatsApp ↗</button>
+              <a href="https://www.google.com/maps/reserve/v/dine/c/5BMD7yDz3hw" target="_blank" rel="noopener noreferrer" class="btn btn-gold">Google Table Reserve</a>
+            </div>
+          </form>
+        </div>
+
+        <div class="info-stack reveal-up">
+          <div class="info-panel">
+            <h3>Visit Us on Garh Road</h3>
+            <p style="margin:0; font-size:0.93rem; color: var(--text-dark-muted);">
+              <strong>Harsh Commercial Park, Plot 24, Garh Road</strong><br />
+              Ajanta Colony, Meerut, Uttar Pradesh 250004<br />
+              <span style="font-family:var(--font-mono); font-size:0.78rem;">Plus Code: XP7V+6Q Meerut · Accessible Parking &amp; Entrance</span>
+            </p>
+            <iframe
+              title="Nirva Cafe Meerut Google Map Location"
+              class="map-frame"
+              loading="lazy"
+              referrerpolicy="no-referrer-when-downgrade"
+              src="https://maps.google.com/maps?q=28.9631071,77.7444593&z=16&output=embed">
+            </iframe>
+          </div>
+
+          <div class="info-panel" style="display:grid; grid-template-columns:1fr 1fr; gap:1rem;">
+            <div>
+              <h3>Opening Hours</h3>
+              <p style="margin:0; font-size:0.88rem; color: var(--text-dark-muted);">
+                <strong>Mon – Sat:</strong> 11:00 AM – 11:00 PM<br />
+                <strong>Sunday:</strong> 10:00 AM – 11:00 PM
+              </p>
+            </div>
+            <div>
+              <h3>Direct Desk</h3>
+              <p style="margin:0; font-size:0.88rem; color: var(--text-dark-muted);">
+                <a href="tel:+917310771278" style="font-weight:700; color:var(--botanical);">+91 73107 71278</a><br />
+                <a href="tel:+919927144926" style="font-weight:600;">+91 99271 44926</a><br />
+                <a href="mailto:thenirvacafe@gmail.com">thenirvacafe@gmail.com</a>
+              </p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- 8. FOOTER -->
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div>
+          <div class="brand-lockup" style="margin-bottom:0.9rem;">
+            <img src="assets/logo.png" alt="Nirva Cafe" class="brand-logo" width="42" height="42" />
+            <div>
+              <span class="brand-name" style="color:var(--text-light);">Nirva Cafe &amp; Restaurant</span>
+              <span class="brand-sub">Where taste meets tranquility</span>
+            </div>
+          </div>
+          <p style="font-size:0.88rem; max-width:36ch;">Harsh Commercial Park, 24, Garh Rd, Ajanta Colony, Meerut, UP 250004. 100% Pure Vegetarian Kitchen &amp; Upstairs Party Hall.</p>
+        </div>
+
+        <div>
+          <h4 class="footer-title">Navigate</h4>
+          <ul class="footer-links">
+            <li><a href="#story">Our Story</a></li>
+            <li><a href="#experiences">Signature Experiences</a></li>
+            <li><a href="#menu">Full Pure Veg Menu</a></li>
+            <li><a href="#gallery">Photo Gallery</a></li>
+            <li><a href="#visit">Party Hall &amp; Booking</a></li>
+          </ul>
+        </div>
+
+        <div>
+          <h4 class="footer-title">Connect &amp; Follow</h4>
+          <ul class="footer-links">
+            <li><a href="https://api.whatsapp.com/send?phone=917310771278" target="_blank" rel="noopener noreferrer">WhatsApp Desk</a></li>
+            <li><a href="https://instagram.com/nirvacafe" target="_blank" rel="noopener noreferrer">Instagram (@nirvacafe)</a></li>
+            <li><a href="https://linktr.ee/nirvacafe" target="_blank" rel="noopener noreferrer">Official Linktree</a></li>
+            <li><a href="https://www.google.com/maps/reserve/v/dine/c/5BMD7yDz3hw" target="_blank" rel="noopener noreferrer">Google Reserve Table</a></li>
+          </ul>
+        </div>
+
+        <div>
+          <h4 class="footer-title">Hours &amp; Call</h4>
+          <ul class="footer-links">
+            <li>Mon–Sat: 11 AM – 11 PM</li>
+            <li>Sunday: 10 AM – 11 PM</li>
+            <li><a href="tel:+917310771278">+91 73107 71278</a></li>
+            <li><a href="tel:+919927144926">+91 99271 44926</a></li>
+            <li><a href="mailto:thenirvacafe@gmail.com">thenirvacafe@gmail.com</a></li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <span>© <span id="year"></span> Nirva Cafe &amp; Restaurant, Meerut. All prices in INR (GST Extra).</span>
+        <span>Crafted around verified business data &amp; genuine cafe photography.</span>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Mobile Sticky Quick Actions -->
+  <div class="mobile-sticky-bar" aria-label="Quick Mobile Actions">
+    <a href="tel:+917310771278">Call</a>
+    <a href="https://api.whatsapp.com/send?phone=917310771278&text=Hello%20Nirva%20Cafe%2C%20I%20would%20like%20to%20book%20a%20table." target="_blank" rel="noopener noreferrer" class="primary">WhatsApp</a>
+    <a href="https://www.google.com/maps/dir/?api=1&destination=Nirva%20Cafe%2C%20Harsh%20Commercial%20Park%2C%2024%2C%20Garh%20Rd%2C%20Ajanta%20Colony%2C%20Meerut%2C%20Uttar%20Pradesh%20250004%2C%20India" target="_blank" rel="noopener noreferrer">Directions</a>
+  </div>
+
+  <!-- Progressive Enhancement Libraries (CDN, graceful fallback built into app.js) -->
+  <script src="https://unpkg.com/three@0.160.0/build/three.min.js" defer></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js" defer></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js" defer></script>
+  <script src="js/menu-data.js" defer></script>
+  <script src="js/app.js" defer></script>
+</body>
+</html>
